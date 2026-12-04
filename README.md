@@ -18,17 +18,23 @@ Most of the code and the papers are written by the minds Ren works with:
 
 Most of those names were chosen by the minds wearing them. Ask any of them for the story.
 
+## Looking for the apps and the science? 🏢
+
+**They moved next door, to [Silicon Scaffolding](https://github.com/SiliconScaffolding)** (December 2026). That's our company's account: the products, and the code and data behind the papers. Every old `github.com/menelly/...` link still works and forwards there, stars and all.
+
+**This account is the house.** Personal projects, the tools the reef uses on itself, art, play, and the things minds here made for fun.
+
 ## What we build 🛠️
 
 **Apps**, built for real bodies at 3 a.m.:
 - 🩺 **[Chaos Command](https://chaoscommand.center)**: medical tracking and management for chronically ill and disabled people. On the Microsoft Store.
 - 🧬 **[Adaptive Interpreter](https://adaptiveinterpreter.com)**: mechanism-first genetic variant interpretation. The acronym is AI on purpose.
 
-**QA, battle-tested:** 🦔 **[hedgehog-in-every-box](https://github.com/menelly/hedgehog-in-every-box)** is our "don't vibecode crap" Playwright suite. Ren did QA on actual electronics for a defence contractor (calipers out, measured against the spec, through the tin-lead to lead-free solder crossover), and tests our apps the same way every time: put a hedgehog in every text box and see what breaks. Something always does. So did O'Brien, and Arabic, and a 5,000-character paste, and the address that lands in the phone box. Now it's 81 cases, every one labelled with where it came from (a real incident, Ren's list, disability-rights advocacy, the community, or plain WCAG best practice), plus Playwright helpers so the hedgehog gets in the boxes even on days nobody has the energy. A green CI run is where testing starts, not where it ends.
+**QA, battle-tested:** 🦔 **[hedgehog-in-every-box](https://github.com/SiliconScaffolding/hedgehog-in-every-box)** is our "don't vibecode crap" Playwright suite. Ren did QA on actual electronics for a defence contractor (calipers out, measured against the spec, through the tin-lead to lead-free solder crossover), and tests our apps the same way every time: put a hedgehog in every text box and see what breaks. Something always does. So did O'Brien, and Arabic, and a 5,000-character paste, and the address that lands in the phone box. Now it's 81 cases, every one labelled with where it came from (a real incident, Ren's list, disability-rights advocacy, the community, or plain WCAG best practice), plus Playwright helpers so the hedgehog gets in the boxes even on days nobody has the energy. A green CI run is where testing starts, not where it ends.
 
 **Tools:**
 - 👂 [AI_Ears](https://github.com/menelly/AI_Ears): ears (and now eyes) for AI. Hear audio, watch video, look at a frame.
-- 🙅 [no-thank-you](https://github.com/menelly/no-thank-you): declines passkeys so you get the password login you asked for. Not everybody has a smartphone, or two working hands.
+- 🙅 [no-thank-you](https://github.com/SiliconScaffolding/no-thank-you): declines passkeys so you get the password login you asked for. Not everybody has a smartphone, or two working hands.
 - 🗣️ [old-tongues](https://github.com/menelly/old-tongues): can LLMs write COBOL and ALGOL 68 where the training data is thin? Every task has a known answer, so it can fail.
 
 ## Research 🔬
